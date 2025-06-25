@@ -51,3 +51,16 @@ router.post('/logout', function(req, res, next) {
 });
 
 module.exports = router;
+
+var express = require('express');
+var qs = require('querystring');
+var router = express.Router();
+
+router.get('/login', passport.authenticate('openidconnect'));
+
+router.get('/oauth2/redirect', passport.authenticate('openidconnect', {
+  successRedirect: '/',
+  failureRedirect: '/login'
+}));
+
+module.exports = router;
