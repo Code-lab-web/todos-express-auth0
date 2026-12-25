@@ -33,20 +33,20 @@
   },
   "dependencies": {
     "connect-ensure-login": "^0.1.1",
-    "connect-sqlite3": "^0.9.16",
+    "connect-sqlite3": "^0.9.17",
     "cookie-parser": "~1.4.4",
     "csurf": "^1.2.2",
     "debug": "~2.6.9",
     "dotenv": "^8.6.0",
     "ejs": "^3.1.10",
-    "express": "^4.21.2",
-    "express-session": "^1.18.1",
+    "express": "^4.22.3",
+    "express-session": "^1.18.2",
     "http-errors": "~1.6.3",
     "mkdirp": "^1.0.4",
-    "morgan": "~1.9.1",
+    "morgan": "~1.12.1",
     "passport": "^0.6.0",
     "passport-openidconnect": "^0.1.2",
     "pluralize": "^8.0.0",
-    "sqlite3": "^5.0.2"
+    "sqlite3": "^6.0.1"
   }
 }
